@@ -9,8 +9,8 @@ Part of my path to becoming a robotics software engineer (ROS 2, C++, Python).
 | Folder | ENPM605 lecture | Topics | Status |
 | --- | --- | --- | --- |
 | `L01_intro/` | L1 — Course Introduction | Python execution pipeline (bytecode, CPython), variables as references, identity vs equality, mutable vs immutable, `None`, PEP 8 naming | ✅ Done |
-| `L02_fundamentals_1/` | L2 — Python Fundamentals I | | ⏳ Next |
-| `L03_fundamentals_2/` | L3 — Python Fundamentals II | | ⏳ |
+| `L02_fundamentals_1/` | L2 — Python Fundamentals I | | ✅ Done |
+| `L03_fundamentals_2/` | L3 — Python Fundamentals II | | ⏳ In Progress |
 | `L04_functions/` | L4 — Function Fundamentals | | ⏳ |
 | `L05_functions_advanced/` | L5 — Advanced Functions | | ⏳ |
 | `L06_oop_1/` | L6 — Object-Oriented Programming I | | ⏳ |
